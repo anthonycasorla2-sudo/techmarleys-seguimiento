@@ -240,6 +240,7 @@ INSERT INTO "capturas" VALUES(233,'2026-12-14 15:07:12',1,NULL,144,407,65798.89)
 INSERT INTO "capturas" VALUES(234,'2026-12-14 16:07:19',1,NULL,143,406,65343.89);
 INSERT INTO "capturas" VALUES(235,'2026-12-14 17:07:25',1,NULL,143,406,65343.89);
 INSERT INTO "capturas" VALUES(236,'2026-12-14 18:07:17',1,NULL,143,406,65343.89);
+INSERT INTO "capturas" VALUES(237,'2026-12-14 19:08:17',0,'<urlopen error timed out>',NULL,NULL,NULL);
 CREATE TABLE eventos (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     captura_id INTEGER, fecha_hora TEXT, fecha TEXT, hora TEXT,
@@ -17063,6 +17064,6 @@ INSERT INTO "stock_historial" VALUES(236,507,1,70.0);
 CREATE INDEX ix_eventos_fecha ON eventos(fecha);
 CREATE INDEX ix_eventos_tipo ON eventos(tipo);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('capturas',236);
+INSERT INTO "sqlite_sequence" VALUES('capturas',237);
 INSERT INTO "sqlite_sequence" VALUES('eventos',581);
 COMMIT;
