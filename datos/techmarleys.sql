@@ -368,6 +368,7 @@ INSERT INTO "capturas" VALUES(361,'2026-12-29 17:07:21',1,NULL,139,387,57943.89)
 INSERT INTO "capturas" VALUES(362,'2026-12-29 18:07:31',1,NULL,139,386,57933.89);
 INSERT INTO "capturas" VALUES(363,'2026-12-29 19:07:20',1,NULL,139,386,57933.89);
 INSERT INTO "capturas" VALUES(364,'2026-12-29 20:07:25',0,'Expecting value: line 1 column 1 (char 0)',NULL,NULL,NULL);
+INSERT INTO "capturas" VALUES(365,'2026-12-29 20:20:05',0,'Expecting value: line 1 column 1 (char 0)',NULL,NULL,NULL);
 CREATE TABLE eventos (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     captura_id INTEGER, fecha_hora TEXT, fecha TEXT, hora TEXT,
@@ -15904,6 +15905,6 @@ INSERT INTO "stock_historial" VALUES(363,507,1,70.0);
 CREATE INDEX ix_eventos_fecha ON eventos(fecha);
 CREATE INDEX ix_eventos_tipo ON eventos(tipo);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('capturas',364);
+INSERT INTO "sqlite_sequence" VALUES('capturas',365);
 INSERT INTO "sqlite_sequence" VALUES('eventos',740);
 COMMIT;
